@@ -1,0 +1,7 @@
+@font-face {
+  font-family: 'test font';
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  src: url('../fonts/font-copy.ttf') format('woff2');
+}
